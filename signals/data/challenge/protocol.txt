@@ -1,0 +1,8 @@
+Conditional v1 historical holdout
+Primary endpoint: paired change in arithmetic mean net excess over Nifty Auto, conditional minus adaptive, one stock, 5 bp slippage each side plus existing execution.py charges and whole shares on INR 100000.
+Secondary: mean rank IC, wins, worst excess, dispersion, year and stress slices, 0/10/25/50 bp costs.
+Use the first session after each quarterly position closes as decision day. Use all windows with eight completed quarterly windows and 20 subsequent sessions in the existing 2020-01-01 to 2026-11-30 calendar (15 from Feb 2023 to Aug 2026).
+Reuse the preceding quarterly eligible cohort, fundamentals and forecast features, update 20-session price momentum (bonus adjusted) and Nifty Auto state to the decision close. No new quarterly release inputs.
+Train both rules only on original quarterly outcomes with exit strictly before decision. No holdout trade outcomes enter training. No holdout rule selection or tuning.
+Take the top-ranked issuer, alphabetical tie break. Enter next open and exit session 20 close. Compare on identical dates. Require complete issuer and index quotes. No removal for performance.
+This tests persistence at later entry dates. Original pre-announcement backtest is development only. Historical prices and later windows can be related across studies. No prospective sample.

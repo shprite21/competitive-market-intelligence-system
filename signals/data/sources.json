@@ -1,0 +1,305 @@
+{
+  "12032025.csv": {
+    "sha256": "dc3961041933005df45210e340f114b490590f2f5013626d5068deaadc565e7b",
+    "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_12032025.csv"
+  },
+  "12082025.csv": {
+    "sha256": "5f3d3cadd95525d0fa9f5f8f8d0572c1a437f2a2d3afd8c30c6ca2eac5d9715e",
+    "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_12082025.csv"
+  },
+  "15042025.csv": {
+    "sha256": "f9200b0e0b1bf10201e9e82d6efbd7420e4e69aadbda7f573fbf9261c7601a6e",
+    "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_15042025.csv"
+  },
+  "15052025.csv": {
+    "sha256": "a7011e0ed48a9cf1f773d226988267071c8dad9704cbaad0b56e6960f705e3ae",
+    "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_15052025.csv"
+  },
+  "15072025.csv": {
+    "sha256": "852129f8f69672028c328d5f84e16532373b737e8b1eb6738bfb4d290ecf4893",
+    "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_15072025.csv"
+  },
+  "16042025.csv": {
+    "sha256": "8c74e325d8a6b18936080522b5e210e39e8b31bb9a041fdd306edb090ce05fa1",
+    "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_16042025.csv"
+  },
+  "16072025.csv": {
+    "sha256": "bee1f3c0f443d690e56e3a62f15a86e57986f1c66a33aa7be6d658f9b4a1c57e",
+    "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_16072025.csv"
+  },
+  "17062025.csv": {
+    "sha256": "1dced3de5a49f8ca4dfa39ea121b93a8c986519bc97c2edbd156a05ff91e04a1",
+    "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_17062025.csv"
+  },
+  "25092025.csv": {
+    "sha256": "9237a7026023f9a03f90d542c733b08ec6c268e9fd69505c05a6d74ca7bd640a",
+    "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_25092025.csv"
+  },
+  "25112025.csv": {
+    "sha256": "cf2587c6757f2bf58faf0c9d8aff8ab57a0103fa6b21e04e871955b938952589",
+    "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_25112025.csv"
+  },
+  "27102025.csv": {
+    "sha256": "cc8283797bb6c3577503b19232bfd4d77f8c0b66c339aa1e109c55eb742b274c",
+    "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_27102025.csv"
+  },
+  "28102025.csv": {
+    "sha256": "0bf85aa16b453022fa10a40ef207d9e3697446364651165c1a7e224524fd4aba",
+    "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_28102025.csv"
+  },
+  "MARUTI.json": {
+    "sha256": "67d60f71e02aef9ad30c11fea08386dedec4284b54bfeef8a5d93ed9d8ffb6e3",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/MARUTI.NS?period1=1735689600&period2=1767225600&interval=1d&events=div%2Csplits"
+  },
+  "a1.jpg": {
+    "sha256": "014dd7fd331b0ce5d9fe59982d19ad753bbcda8d93c61f36ea8d50ddb8265ba0",
+    "url": "https://static.wixstatic.com/media/1da610_c74a9c27f785442daca5c9d312fab25d~mv2.jpg"
+  },
+  "a10.jpg": {
+    "sha256": "ac1f52073c52e23876a4f971e92aadd3339d05cad5981690531e38d08c0ccf6f",
+    "url": "https://static.wixstatic.com/media/1da610_6dfcbfa823d0418fafedeb859fc08962~mv2.jpg"
+  },
+  "a11.jpg": {
+    "sha256": "8f469ad4e2ea2bf9e4c61c9d9ee04d9d74d6dcfc39137cece0050760c534734c",
+    "url": "https://static.wixstatic.com/media/1da610_15e43e48ff094d6681bd6b0fb1926bba~mv2.jpg"
+  },
+  "a12.jpg": {
+    "sha256": "e14de0173b1c29352a6a8e48287f43bf0116d706438728b6474a052f3852757c",
+    "url": "https://static.wixstatic.com/media/1da610_ee676bc53eef45bcb44aae940b5408d0~mv2.jpg"
+  },
+  "a2.jpg": {
+    "sha256": "0d3d1f6771e5b2b6e1034ae170e2176825d82cc5ee8d8db4f6fe2702879b6535",
+    "url": "https://static.wixstatic.com/media/1da610_4261ba86c5d24d8299100c17d4600800~mv2.jpg"
+  },
+  "a3.jpg": {
+    "sha256": "eb7d64fb3123652385a88f24ac999f093da429a43cff153d3e91e3e3d9ea70e7",
+    "url": "https://static.wixstatic.com/media/1da610_e275f31a98354bbe89d93d7f4efaec9a~mv2.jpg"
+  },
+  "a4.jpg": {
+    "sha256": "3a215e29fe023ff116e7b9843ccf7655d4e5b7d15600d293a4a5c74243f7bf87",
+    "url": "https://static.wixstatic.com/media/1da610_771c2b298e5544d5975512014c4a21f7~mv2.jpg"
+  },
+  "a5.jpg": {
+    "sha256": "0376b57cdf33ca40851f209cb27a0e6f16120d5bac846c57c31790c39731be00",
+    "url": "https://static.wixstatic.com/media/1da610_79925f94962e4ba09dff8f34f08e71fc~mv2.jpg"
+  },
+  "a6.jpg": {
+    "sha256": "34e352b472f01aece76c9549925eeeccea6400c6792e3865fe603aaa9348e8d2",
+    "url": "https://static.wixstatic.com/media/1da610_c02154bf9e1f43c286596e0b96c054b6~mv2.jpg"
+  },
+  "a7.jpg": {
+    "sha256": "6f1022dc534ab5e30596c4dabeb36261a76a437e5a4373697805328ffee487e8",
+    "url": "https://static.wixstatic.com/media/1da610_9013c298da3448e7bae6427e6b405b35~mv2.jpg"
+  },
+  "a8.jpg": {
+    "sha256": "836b99984a8d33bf1726e34e9ee6d542948d3b145eaa024f79fd1ea6fb3020a4",
+    "url": "https://static.wixstatic.com/media/1da610_6bdb1b52b5ed49ec88bcaf85002492c5~mv2.jpg"
+  },
+  "a9.jpg": {
+    "sha256": "10dcaf0b54055fbb4a93233c696fa3b34d73b2b883862b882eeb63c12ea8aa72",
+    "url": "https://static.wixstatic.com/media/1da610_1415ce56f783460ea4aca87ec25008ba~mv2.jpg"
+  },
+  "bq1.pdf": {
+    "sha256": "0fab4bb6c9696c390acd89921c28c7dbbfd2c90611701a12dd52665ce21b8993",
+    "url": "https://nsearchives.nseindia.com/corporate/MARUTIASHISH_31072025145652_Results_30June2025.pdf"
+  },
+  "bq2.pdf": {
+    "sha256": "6f9b87b6d1f436ec92f2c5a18148b5ea064aae42784df679a4772974e61521ab",
+    "url": "https://nsearchives.nseindia.com/corporate/MARUTIASHISH_31102025141548_Stxintimation_FinancialReults_30Sep2025.pdf"
+  },
+  "bq3.pdf": {
+    "sha256": "3c071719a04b21cb1fe81533f6b7c531a5c7b49403f32e38469ee80d1156299b",
+    "url": "https://nsearchives.nseindia.com/corporate/Results_29012025133842.pdf"
+  },
+  "bq4.pdf": {
+    "sha256": "5e1707ba47fca6d987c3ea8a3966422c8399cc238027fe300d80bf1cd3286930",
+    "url": "https://nsearchives.nseindia.com/corporate/MARUTI_25042025140411_3_Results_Q4_25.pdf"
+  },
+  "dir0.html": {
+    "sha256": "38924f35d8cbe741ba7f1823e005a6867a8e16db28775f93dae72c72a1ae766f",
+    "url": "https://www.cardekho.com/Maruti/Bangalore/car-service-center.htm"
+  },
+  "dir1.html": {
+    "sha256": "5163b5ed03f056e95ac289d0d175bcea67329b4f5d998d69d0953677e8783ffc",
+    "url": "https://www.cardekho.com/Hyundai/Bangalore/car-service-center.htm"
+  },
+  "dir2.html": {
+    "sha256": "379b121520b01f991514eae097839b1d998159c293187752ede65da143197562",
+    "url": "https://www.cardekho.com/Mahindra/Bangalore/car-service-center.htm"
+  },
+  "dir3.html": {
+    "sha256": "b0c5fcba8bc21d8ce377d601dbeedd1b023141654de4fb77c05ce3e7c4e3a8e4",
+    "url": "https://www.cardekho.com/Tata/Bangalore/car-service-center.htm"
+  },
+  "hdec.pdf": {
+    "sha256": "80f38e65f9ff2dba7088a088a355095dd4f7bbb06b73984091d0e9771157ec58",
+    "url": "https://nsearchives.nseindia.com/corporate/OUTCOMEHMIL_28012025142855.pdf"
+  },
+  "holiday.pdf": {
+    "sha256": "1e0f85615fbbcde9243dd6cafbbad4d9b581b8d2467fd9e27c0a4fe42a720c7d",
+    "url": "https://nsearchives.nseindia.com/content/circulars/CMTR65587.pdf"
+  },
+  "hq1.pdf": {
+    "sha256": "5d135023b6ddb938603428c6306a77c89e89bf76d679a3e19406386aa3d41a30",
+    "url": "https://nsearchives.nseindia.com/corporate/HMILNSE_30072025143125_OutcomeHMIL30072025.pdf"
+  },
+  "hq4.pdf": {
+    "sha256": "ae514cf88090e6b452cd04c303a11ad7ddd338aed5fba94f2ea9f2bb0c89da6c",
+    "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/investor-relations/annoucements/board-meeting16.pdf"
+  },
+  "hsep.pdf": {
+    "sha256": "37a9eebdcf941543b11c3f0c786a15b20426d54544b29428698a10aa767dd0a3",
+    "url": "https://nsearchives.nseindia.com/corporate/HMILNSE_30102025143036_BMOUTCOME.pdf"
+  },
+  "hy2.pdf": {
+    "sha256": "5e1538da58c69163752dd76f82da7efd8a8d8c79e4f3ed6bc4447f0ea69e6824",
+    "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/investor-relations/annoucements/press-release-Q2FY26-results.pdf"
+  },
+  "i12082025.csv": {
+    "sha256": "792db27b1f1286b73ac70b723c980d32ca85f1b3a82a163bd8924c7b1b2b402a",
+    "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_12082025.csv"
+  },
+  "i15052025.csv": {
+    "sha256": "4a7ba65c2ba66a53d4c6c092376b244499eb263bc3f3fc4eb96cefe2fa59f560",
+    "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_15052025.csv"
+  },
+  "i16042025.csv": {
+    "sha256": "c684c0c75aa38932f0a740d4c2e037d356ed5b78a206f3e963c93a1aade7b2cf",
+    "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_16042025.csv"
+  },
+  "i16072025.csv": {
+    "sha256": "be44ccee23fe394aec91b18188f8525b7c77fa1263df6fe8666f35f5d234e983",
+    "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_16072025.csv"
+  },
+  "i25112025.csv": {
+    "sha256": "f8d2cae52b60dd3c4e58cd468ea8141f4c6299f9f6ea93c0034f094e9b2c91db",
+    "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_25112025.csv"
+  },
+  "i28102025.csv": {
+    "sha256": "d47a7b5058366852b114ab3a05aca788b037e57fd63f773f6361086e21dca37b",
+    "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_28102025.csv"
+  },
+  "mq1.pdf": {
+    "sha256": "1a1bacd496fc90bd8ed878740dd4834805042962c2d2d70c59bdf11a435dd12b",
+    "url": "https://www.mahindra.com/sites/default/files/2025-07/MMSEIntimationOutcomeofBoardMeeting30July2025.pdf"
+  },
+  "mq2.pdf": {
+    "sha256": "470085d97b4cf7792b19c30690fdc1c1103140eddf5b271b71e5567099b8668c",
+    "url": "https://www.mahindra.com/sites/default/files/2025-11/SEIntimationOutcomeofBoardMeeting.pdf"
+  },
+  "mq3.pdf": {
+    "sha256": "255d769fc50e9e93c6bb5cb507e47609374a40630cfa69923c6f1277d651e362",
+    "url": "https://www.mahindra.com/sites/default/files/2025-02/Quarterly-Result-for-Q3FY25.pdf"
+  },
+  "mq4.pdf": {
+    "sha256": "d6700a7f379d61f4e68a809792924dfb6e2bb6e7255dbbefbbdd5a9df0e654c5",
+    "url": "https://www.mahindra.com/sites/default/files/2025-05/SEIntimationOutcomeofBoardMeetingonFinResultDividendAGM.pdf"
+  },
+  "nexon": {
+    "url": "https://www.mycarhelpline.com/index.php?Itemid=91&id=621&option=com_easyblog&view=entry"
+  },
+  "price0.html": {
+    "sha256": "a4496081f922093a3a54369e8af0a4e37af03899d775da09c0129a955d55017b",
+    "url": "https://www.carwale.com/maruti-suzuki-cars/brezza/price-in-bangalore/"
+  },
+  "price1.html": {
+    "sha256": "999e470762770649cf19809029768cee7b124a15ab3a32cb07fc150e006e48d6",
+    "url": "https://www.carwale.com/hyundai-cars/venue/price-in-bangalore/"
+  },
+  "price2.html": {
+    "sha256": "f6df5ca326e6ff0783e4ea61155d26396bae81db9bfd6b98e9634e14c6a37397",
+    "url": "https://www.carwale.com/mahindra-cars/xuv-3xo/price-in-bangalore/"
+  },
+  "price3.html": {
+    "sha256": "0921ccf5c9bc47bdeb5c50fc2d50778171db5a46ec2f6414e8375ac4f2bd6fb1",
+    "url": "https://www.carwale.com/tata-cars/nexon/price-in-bangalore/"
+  },
+  "sale1.html": {
+    "sha256": "ab761f51f4b706e54fd95ab9f03c57ac1b69fac99fc3e652c5801c836241f178",
+    "url": "https://www.autopunditz.com/post/top-25-selling-cars-in-india-for-january-2025"
+  },
+  "sale10.html": {
+    "sha256": "0e8458bc3ccbb54b721412b241f44a4579e06422e6ebe72208442b2415ac2f47",
+    "url": "https://www.autopunditz.com/post/top-25-selling-cars-in-india-for-october-2025"
+  },
+  "sale11.html": {
+    "sha256": "c9a7fb5a48362c99b22b0b4e150cff0501f974ab165b4608cfc68c2331bf4e37",
+    "url": "https://www.autopunditz.com/post/top-25-selling-cars-in-india-for-november-2025"
+  },
+  "sale12.html": {
+    "sha256": "5f677f746a0db7cfc3675d0b2d70809bd8e9fa23190711bd9e3a17f4ea27d278",
+    "url": "https://www.autopunditz.com/post/top-25-selling-cars-in-india-for-december-2025"
+  },
+  "sale2.html": {
+    "sha256": "4fc4054e6565187751800436547d685b771fadc65f9dfc7b592ea63dc4c2d274",
+    "url": "https://www.autopunditz.com/post/top-25-selling-cars-in-india-for-february-2025"
+  },
+  "sale3.html": {
+    "sha256": "2a75764af94752d8108ed8b2476bc19f5135e2f5f4390be0a74d58e8f8330a51",
+    "url": "https://www.autopunditz.com/post/top-25-selling-cars-in-india-for-march-2025"
+  },
+  "sale4.html": {
+    "sha256": "6a5fc6da9bbd335cf892d0a9274f9f64208f33bd8838cefb05eac1fbf830001a",
+    "url": "https://www.autopunditz.com/post/top-25-selling-cars-in-india-for-april-2025"
+  },
+  "sale5.html": {
+    "sha256": "49148bbbbd0ddae60a6b30c5680b18fa343a1f455fcd189e538bbeeaef257f28",
+    "url": "https://www.autopunditz.com/post/top-25-selling-cars-in-india-for-may-2025"
+  },
+  "sale6.html": {
+    "sha256": "b68d64cd14742253104f3ff0e5d97a002186e46cdfb94c2ba84f4e1d49acf00e",
+    "url": "https://www.autopunditz.com/post/top-25-selling-cars-in-india-for-june-2025"
+  },
+  "sale7.html": {
+    "sha256": "1696083415694399de6f4f43bf4980deb3ee943120caf58bf3f29052ca13906c",
+    "url": "https://www.autopunditz.com/post/top-25-selling-cars-in-india-for-july-2025"
+  },
+  "sale8.html": {
+    "sha256": "4e743305232b65ae01068de9f6b49c2d954a1ef8036b58d39d9ea0a69f8b1566",
+    "url": "https://www.autopunditz.com/post/top-25-selling-cars-in-india-for-august-2025"
+  },
+  "sale9.html": {
+    "sha256": "e4ef919405c69308838d9c080f713e32cddb8fceba445ebc89f8951227f47659",
+    "url": "https://www.autopunditz.com/post/top-25-selling-cars-in-india-for-september-2025"
+  },
+  "svc0.html": {
+    "sha256": "2c61205e7f4f6ba77f891c2476e43f486de4b89a8e0063dd004a50fa1abf2cc5",
+    "url": "https://www.v3cars.com/mahindra-cars/xuv-3xo/maintenance-cost"
+  },
+  "svc1.html": {
+    "sha256": "67e627c1d9fd82a217e151c39ef9554858b1af448070d16f44bcca57ccf913d3",
+    "url": "https://www.v3cars.com/maruti-arena-cars/brezza/maintenance-cost"
+  },
+  "svc2.html": {
+    "sha256": "428471041e793a67fcbecf84bc5c4d182d1e3c179a0243f9b0bca116e43504d2",
+    "url": "https://www.v3cars.com/hyundai-cars/venue/maintenance-cost"
+  },
+  "tq1.pdf": {
+    "sha256": "bb4d9fde7be2516c2f69afadc6cc29081287a766b8c80afc670827044eb3fb2d",
+    "url": "https://nsearchives.nseindia.com/corporate/TATAMOTORSSJS_08082025161820_1NSEBSELETTER.pdf"
+  },
+  "tq2.pdf": {
+    "sha256": "65cf55a19a637d2dbbb0b37e6b45fdcc6df2d52c07293a825d910712207992f8",
+    "url": "https://nsearchives.nseindia.com/corporate/TATAMOTORSSJS_14112025152730_NSEBSEFINAL.pdf"
+  },
+  "tq3.pdf": {
+    "sha256": "fcc2a39ff1bc2c2445597c7a68004b7c5e9ffb49d601beeed733e996e6d3abce",
+    "url": "https://nsearchives.nseindia.com/corporate/NSEBSELETTERFINAL_29012025162602.pdf"
+  },
+  "tq4.pdf": {
+    "sha256": "2656c98cfb5798d8c5982d7b9a27f10cad70bb4f016fb82917cd9a61784e26a8",
+    "url": "https://nsearchives.nseindia.com/corporate/TATAMOTORSSJS_13052025160310_nsebseletterfinal.pdf"
+  },
+  "w0": {
+    "url": "https://www.marutisuzuki.com/arena/service/warranty"
+  },
+  "w1": {
+    "url": "https://www.hyundai.com/in/en/connect-to-service/warranty-policy/overview.html"
+  },
+  "w2": {
+    "url": "https://auto.mahindra.com/on/demandware.static/-/Sites-amc-Library/default/dw22214614/X3XO/XUV-3XO-Brochure.pdf#page=26"
+  },
+  "w3": {
+    "url": "https://www.carwale.com/tata-cars/nexon/smart/"
+  }
+}

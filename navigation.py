@@ -1,14 +1,19 @@
-"""Shared two-position workspace navigation."""
+"""Shared workspace navigation."""
 
 import streamlit as st
 
 
 def render_workspace_toggle(current: str) -> None:
-    columns = st.columns([1, 2, 1])
+    pages = {
+        "Overview": "app.py",
+        "Financial intelligence": "pages/2_Financial_Intelligence.py",
+        "Signals": "pages/3_Signals.py",
+    }
+    columns = st.columns([1, 3, 1])
     with columns[1]:
         selected = st.segmented_control(
             "Workspace",
-            ["Overview", "Financial intelligence"],
+            list(pages),
             default=current,
             required=True,
             selection_mode="single",
@@ -16,4 +21,4 @@ def render_workspace_toggle(current: str) -> None:
             width="stretch",
         )
     if selected != current:
-        st.switch_page("app.py" if selected == "Overview" else "pages/2_Financial_Intelligence.py")
+        st.switch_page(pages[selected])

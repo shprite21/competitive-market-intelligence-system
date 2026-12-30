@@ -131,6 +131,26 @@ else:
 financial_tab, market_tab, news_tab = st.tabs(["Filings", "Market", "News"])
 
 with financial_tab:
+    with st.expander("Passenger vehicles · verified quarterly filings"):
+        from signals.store import AS_OF, Ledger
+
+        catalog = Ledger()
+        filings = [r for r in catalog.snapshot(AS_OF).values() if r["kind"] == "filing"]
+        st.caption("Consolidated statements used in Signals. Monetary values in INR crore.")
+        st.table(
+            pd.DataFrame(
+                [
+                    dict(
+                        issuer=r["entity"], period=r["period"], released=r["release"], **r["values"]
+                    )
+                    for r in filings
+                ]
+            ).set_index("issuer")
+        )
+        choice = st.selectbox("Inspect filing", [r["id"] for r in filings])
+        selected_filing = next(r for r in filings if r["id"] == choice)
+        st.markdown(f"[{selected_filing['locator']}]({selected_filing['url']})")
+        catalog.db.close()
     st.subheader("Extract and compare financial statements")
     st.write(
         "The filing pipeline selects reports from `Code/report_data.json`, downloads and indexes "

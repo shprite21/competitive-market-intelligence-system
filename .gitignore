@@ -1,5 +1,6 @@
 .venv/
 .tools/
+.cmis/
 Code/.env
 .env
 .streamlit/secrets.toml

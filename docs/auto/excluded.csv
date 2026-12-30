@@ -1,0 +1,79 @@
+cutoff,reason,symbol
+2021-04-12,Outside comparable consolidated series,M&M
+2021-04-12,Outside comparable consolidated series,HYUNDAI
+2021-04-12,Outside comparable consolidated series,FORCEMOT
+2021-07-12,Outside comparable consolidated series,M&M
+2021-07-12,"('TATAMOTORS', '2020-06-30')",TATAMOTORS
+2021-07-12,Outside comparable consolidated series,HYUNDAI
+2021-07-12,Outside comparable consolidated series,FORCEMOT
+2021-10-11,Outside comparable consolidated series,M&M
+2021-10-11,"('TATAMOTORS', '2020-06-30')",TATAMOTORS
+2021-10-11,Outside comparable consolidated series,HYUNDAI
+2021-10-11,Outside comparable consolidated series,FORCEMOT
+2022-01-11,Outside comparable consolidated series,M&M
+2022-01-11,Outside comparable consolidated series,HYUNDAI
+2022-01-11,Outside comparable consolidated series,FORCEMOT
+2022-04-11,Outside comparable consolidated series,M&M
+2022-04-11,Outside comparable consolidated series,HYUNDAI
+2022-04-11,Outside comparable consolidated series,FORCEMOT
+2022-07-11,Noncomparable or unreleased 2021-03-31,M&M
+2022-07-11,Outside comparable consolidated series,HYUNDAI
+2022-07-11,June 2022 original unavailable,BAJAJ-AUTO
+2022-07-11,June 2022 original unavailable,ASHOKLEY
+2022-07-11,Outside comparable consolidated series,FORCEMOT
+2022-10-11,Outside comparable consolidated series,HYUNDAI
+2022-10-11,"('BAJAJ-AUTO', '2022-06-30')",BAJAJ-AUTO
+2022-10-11,"('ASHOKLEY', '2022-06-30')",ASHOKLEY
+2022-10-11,Outside comparable consolidated series,FORCEMOT
+2023-01-11,Year-ago filing unavailable,M&M
+2023-01-11,Outside comparable consolidated series,HYUNDAI
+2023-01-11,"('BAJAJ-AUTO', '2022-06-30')",BAJAJ-AUTO
+2023-01-11,"('ASHOKLEY', '2022-06-30')",ASHOKLEY
+2023-01-11,Outside comparable consolidated series,FORCEMOT
+2023-04-11,"('M&M', '2021-12-31')",M&M
+2023-04-11,Outside comparable consolidated series,HYUNDAI
+2023-04-11,Outside comparable consolidated series,FORCEMOT
+2023-07-11,Outside comparable consolidated series,HYUNDAI
+2023-07-11,"('BAJAJ-AUTO', '2022-06-30')",BAJAJ-AUTO
+2023-07-11,"('ASHOKLEY', '2022-06-30')",ASHOKLEY
+2023-07-11,Outside comparable consolidated series,FORCEMOT
+2023-10-11,Outside comparable consolidated series,HYUNDAI
+2023-10-11,"('BAJAJ-AUTO', '2022-06-30')",BAJAJ-AUTO
+2023-10-11,"('ASHOKLEY', '2022-06-30')",ASHOKLEY
+2023-10-11,Outside comparable consolidated series,FORCEMOT
+2024-01-11,Outside comparable consolidated series,HYUNDAI
+2024-01-11,Outside comparable consolidated series,FORCEMOT
+2024-04-12,Outside comparable consolidated series,HYUNDAI
+2024-04-12,Outside comparable consolidated series,FORCEMOT
+2024-07-11,Outside comparable consolidated series,HYUNDAI
+2024-07-11,Outside comparable consolidated series,FORCEMOT
+2024-10-11,Outside comparable consolidated series,HYUNDAI
+2024-10-11,Outside comparable consolidated series,FORCEMOT
+2025-01-13,Outside comparable consolidated series,HYUNDAI
+2025-01-13,Outside comparable consolidated series,ESCORTS
+2025-01-13,Outside comparable consolidated series,FORCEMOT
+2025-04-11,Outside comparable consolidated series,TATAMOTORS
+2025-04-11,Discontinued activity in comparison chain,TVSMOTOR
+2025-04-11,Outside comparable consolidated series,ESCORTS
+2025-04-11,Outside comparable consolidated series,FORCEMOT
+2025-07-11,Outside comparable consolidated series,TATAMOTORS
+2025-07-11,Discontinued activity in comparison chain,TVSMOTOR
+2025-07-11,Outside comparable consolidated series,ESCORTS
+2025-10-13,Outside comparable consolidated series,TATAMOTORS
+2025-10-13,Discontinued activity in comparison chain,TVSMOTOR
+2025-10-13,Outside comparable consolidated series,ESCORTS
+2026-01-12,Outside comparable consolidated series,TATAMOTORS
+2026-01-12,Outside comparable consolidated series,BAJAJ-AUTO
+2026-01-12,Discontinued activity in comparison chain,TVSMOTOR
+2026-01-12,Outside comparable consolidated series,ESCORTS
+2026-04-13,Outside comparable consolidated series,TATAMOTORS
+2026-04-13,Outside comparable consolidated series,BAJAJ-AUTO
+2026-04-13,Discontinued activity in comparison chain,TVSMOTOR
+2026-04-13,Outside comparable consolidated series,ESCORTS
+2026-07-13,Outside comparable consolidated series,TATAMOTORS
+2026-07-13,Outside comparable consolidated series,BAJAJ-AUTO
+2026-07-13,Discontinued activity in comparison chain,TVSMOTOR
+2026-07-13,Outside comparable consolidated series,ESCORTS
+2026-10-12,Outside comparable consolidated series,TATAMOTORS
+2026-10-12,Outside comparable consolidated series,BAJAJ-AUTO
+2026-10-12,Outside comparable consolidated series,ESCORTS

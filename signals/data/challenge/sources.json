@@ -1,0 +1,302 @@
+{
+ "0463e5f6b3a41a": {
+  "sha256": "0463e5f6b3a41a78ac45f49289c4b03b2047a8a9408c7b2b38763d1874b18012",
+  "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_13022023.csv"
+ },
+ "067e8dad105a49": {
+  "sha256": "067e8dad105a49ec97eec67dacabaab9a899dbc1eb70047728c07657bcbb1aa6",
+  "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_12022026.csv"
+ },
+ "070fe83c72beab": {
+  "sha256": "070fe83c72beabb064a0b8fe7ec75f2577926ff4e9757d26c72810fd32e02888",
+  "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_08092026.csv"
+ },
+ "076cefad4aa392": {
+  "sha256": "076cefad4aa3924f35b174c4b78558f965134c5e9786abbf2171b851078163b9",
+  "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_09082023.csv"
+ },
+ "1ab9d5af385ae7": {
+  "sha256": "1ab9d5af385ae7769733fded9dcb9bbc4e9bc2ab736e3b11889040be2221157d",
+  "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_12082024.csv"
+ },
+ "1f76a8e854e49c": {
+  "sha256": "1f76a8e854e49c5432e9fbaff3cd76001ef9a7a207d080cbb043fbd932b61bce",
+  "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_08092026.csv"
+ },
+ "20fd763edba029": {
+  "sha256": "20fd763edba029fa8c3946d92a24c4fe1e64be6c6cfd34ac26d902bfa9713e69",
+  "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_11032025.csv"
+ },
+ "2418fdbb9b4843": {
+  "sha256": "2418fdbb9b48433d6b72265094735e8b5f27471273db432ed3dfc9ecddc1f516",
+  "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_09062023.csv"
+ },
+ "28b331a53cdc3b": {
+  "sha256": "28b331a53cdc3b2a21fd350f25bde1b6ef5ce473c88f29f4b1b809a99199d4e8",
+  "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_13032023.csv"
+ },
+ "2a605bdec56595": {
+  "sha256": "2a605bdec56595c6fc49e13faacafe180993bba8bc8e6578ee84c3ecefc31d27",
+  "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_12082026.csv"
+ },
+ "2a60f9bb87e49c": {
+  "sha256": "2a60f9bb87e49c545e3d919334c5b1282b85dc66ee9ba53a537f616c23c61570",
+  "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_10092025.csv"
+ },
+ "2d7f0241deb241": {
+  "sha256": "2d7f0241deb2411999a2385d0271fb8dc6ab83d4f5a78e0eac9b561738c41563",
+  "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_15052024.csv"
+ },
+ "358cc7a6bed864": {
+  "sha256": "358cc7a6bed8640740dfa9469891f764008fc797c10de9663396874f47c65ce6",
+  "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_16052024.csv"
+ },
+ "362483b37438c1": {
+  "sha256": "362483b37438c17c8b70459825e55209a42a84258dd87d56ab94de584c4648ea",
+  "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_12052023.csv"
+ },
+ "37ac80b855a76b": {
+  "sha256": "37ac80b855a76b479920ec3a5fa6669b341e4244882ea459e8885bd33ef91d6f",
+  "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_07092023.csv"
+ },
+ "39911bb3ce4f13": {
+  "sha256": "39911bb3ce4f13330a40bcb0ec006347265fc96b6989514c62ef5c3970ab2587",
+  "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_10112023.csv"
+ },
+ "3a8220aa3986e7": {
+  "sha256": "3a8220aa3986e7a76575f71b988bcaeca59e2adb7004ccdc15f8c7ada7132ad2",
+  "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_11122023.csv"
+ },
+ "3aa02e0f1241f9": {
+  "sha256": "3aa02e0f1241f92a1a0dffdf0172b7895213aa36dd22d7294cb06b17ec0f759f",
+  "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_11032024.csv"
+ },
+ "3b930ab2cf355f": {
+  "sha256": "3b930ab2cf355fdb8768fe918f99b9ee7629573c8a5de22a2ba0448188bfa339",
+  "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_11032025.csv"
+ },
+ "3cf421ded9db9c": {
+  "sha256": "3cf421ded9db9c89c0b5dac1ad3d786bfb34a37f3eace6b16ee156bf45f7bc40",
+  "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_12062025.csv"
+ },
+ "3f05a18f04b240": {
+  "sha256": "3f05a18f04b24061094c659f82755f701c2362d9fe73b4a3915636de19f45bab",
+  "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_10082023.csv"
+ },
+ "415b90bf1d2473": {
+  "sha256": "415b90bf1d2473e871e82b722ba88ee8f5d65efc5332c0b5484fab1d9ee5baee",
+  "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_11082026.csv"
+ },
+ "42e5c50483abcf": {
+  "sha256": "42e5c50483abcf74d4ef3222ce0bf60df0c1719bbd547a2da5b6ed9238016857",
+  "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_11122025.csv"
+ },
+ "46f8e3a0e5fc09": {
+  "sha256": "46f8e3a0e5fc0939a55393452ffd2314fcaf0a274472cf233a41b70e1cf23b9e",
+  "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_14112025.csv"
+ },
+ "49d06d6ac4cebb": {
+  "sha256": "49d06d6ac4cebb7dbbc333979a921fb651671105d2235ee387a19856745845ca",
+  "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_11122023.csv"
+ },
+ "4a6f3522e137df": {
+  "sha256": "4a6f3522e137dfcd00ef1846d2df23e189ef06c0eaadf665e234d21f1d164871",
+  "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_13112025.csv"
+ },
+ "4b48b15de1e6f1": {
+  "sha256": "4b48b15de1e6f19d043600cb5e79e7efb216b06dbc3199181ca157aaacd3f1c3",
+  "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_12062024.csv"
+ },
+ "4b7145d295efb1": {
+  "sha256": "4b7145d295efb19998b79eeab918138d4f782af84119853cae00ad21a5bec9e7",
+  "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_12062025.csv"
+ },
+ "4c9d671928d42f": {
+  "sha256": "4c9d671928d42f427c0565d26a01c644e071ed3d4195c5927d1a812ce751817b",
+  "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_10092024.csv"
+ },
+ "4de2aed16d4f56": {
+  "sha256": "4de2aed16d4f56b89a61ed4550025c858ee6cb68ba51f17d73177cf16ec0279d",
+  "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_12082026.csv"
+ },
+ "55ccd5e71d54e5": {
+  "sha256": "55ccd5e71d54e5ac647b0356b4e9b6460c17f4e4629b5427e7924781a993519f",
+  "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_11112024.csv"
+ },
+ "568ccf788d422c": {
+  "sha256": "568ccf788d422ce1010af25a62aa400c1cf5d89287a1e9cf20780f723ff88374",
+  "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_14052026.csv"
+ },
+ "56aacfae262690": {
+  "sha256": "56aacfae262690d8cbb0c20dee02891eaa2796026c597194f2e6aecf1588a96c",
+  "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_12112023.csv"
+ },
+ "58639ff8d9e2d6": {
+  "sha256": "58639ff8d9e2d6a15e0d4dfe555ff5d2769a6ac969f5e80123edc63cfd532eb0",
+  "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_11122025.csv"
+ },
+ "5be9dd94185338": {
+  "sha256": "5be9dd9418533820fc4fcd98d871291976d4d9b185778b8c6650f799f87d5415",
+  "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_13032023.csv"
+ },
+ "5e4f44164f34fb": {
+  "sha256": "5e4f44164f34fb00e604116ffe22558fbcd76cf27d70af73772ecd791a2a10f6",
+  "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_12112023.csv"
+ },
+ "5f3d3cadd95525": {
+  "sha256": "5f3d3cadd95525d0fa9f5f8f8d0572c1a437f2a2d3afd8c30c6ca2eac5d9715e",
+  "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_12082025.csv"
+ },
+ "65623047cd40db": {
+  "sha256": "65623047cd40db32976870b0d4508457e3df7decfda1dded64a7fe1323be350a",
+  "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_13082024.csv"
+ },
+ "659f79bfaa0968": {
+  "sha256": "659f79bfaa096892288e745d030339dbec96e3ac40de79d440433320033f1e46",
+  "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_11122024.csv"
+ },
+ "6860aff80b0e67": {
+  "sha256": "6860aff80b0e6796a81e475c1d32f017e8c374d443f465b3d0e9a8141115986d",
+  "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_11082025.csv"
+ },
+ "6971584b72d4f3": {
+  "sha256": "6971584b72d4f3174ad37c8d16b427532d5f537007ee63f7716c30a267ed1696",
+  "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_12062026.csv"
+ },
+ "6d02b4c5b836fb": {
+  "sha256": "6d02b4c5b836fb3d52a0712bbd6192a2be7c89e8b9cdd1be89cf4b8e6dd5c0f5",
+  "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_13022024.csv"
+ },
+ "6e57b8cc9dab79": {
+  "sha256": "6e57b8cc9dab79f636f8357d28705134ce6f54f2770b6cfdedd3df38c8c12aab",
+  "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_11022025.csv"
+ },
+ "73e9118dd55a1b": {
+  "sha256": "73e9118dd55a1bdc2601b80d0bb764905d39fbfe2693f5ce6897f0551b6491b3",
+  "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_10092025.csv"
+ },
+ "76cc16dc85f34b": {
+  "sha256": "76cc16dc85f34b4c897a4d04126c73c820688ab160f7fbf1c23f149919b61c35",
+  "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_11022026.csv"
+ },
+ "792db27b1f1286": {
+  "sha256": "792db27b1f1286b73ac70b723c980d32ca85f1b3a82a163bd8924c7b1b2b402a",
+  "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_12082025.csv"
+ },
+ "7c76d0aef0b64d": {
+  "sha256": "7c76d0aef0b64d81c1e583486ca59d50953502656192032ea6e53d3c9900a0ac",
+  "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_12022026.csv"
+ },
+ "8237145718d456": {
+  "sha256": "8237145718d4561a3d0cf7bafa45b764e4a4b26f88377a4bfed0f1baf0ad2e5d",
+  "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_15052023.csv"
+ },
+ "84873db6df398d": {
+  "sha256": "84873db6df398d0f4ead34ce2f3a57af2abcaabdbaf3226f9b02dc1cae8fce96",
+  "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_11122024.csv"
+ },
+ "88db533ea65b3b": {
+  "sha256": "88db533ea65b3bc4be109c08b5fe0b4a3d68f91a896f5f96bdac84397277cc10",
+  "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_13022024.csv"
+ },
+ "98143ed8163005": {
+  "sha256": "98143ed8163005c730c8b4e1679de28c760750d70253d5db6c65cf2f1e60dc6e",
+  "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_10082023.csv"
+ },
+ "9f2e98ac1f7941": {
+  "sha256": "9f2e98ac1f7941be68e14544dee999cc9f5807ab412791609f1586f93e03a32d",
+  "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_15052026.csv"
+ },
+ "9fcf784f723803": {
+  "sha256": "9fcf784f723803f56b369d89b6e65fff7453e5624b0e9ea5a7814690bbc2a25d",
+  "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_11032024.csv"
+ },
+ "a6991f25675574": {
+  "sha256": "a6991f25675574ee772db7e67bd37b8383b49e1335b6ed2b41de728864c8754e",
+  "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_13022023.csv"
+ },
+ "a7011e0ed48a9c": {
+  "sha256": "a7011e0ed48a9cf1f773d226988267071c8dad9704cbaad0b56e6960f705e3ae",
+  "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_15052025.csv"
+ },
+ "b1643fa9c6bc9b": {
+  "sha256": "b1643fa9c6bc9b1311e239d67d68267706d36626b3a22686c67d17d9c4d2cb7d",
+  "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_16052025.csv"
+ },
+ "b2514c2cf84963": {
+  "sha256": "b2514c2cf8496380098dfc76662c084cf00438b9e8d30e9f60d718dbe27a57c4",
+  "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_12062024.csv"
+ },
+ "b3ab20df94cf7b": {
+  "sha256": "b3ab20df94cf7b204d18293e2dd18560417addbe773e24b4daec6c2bf3cf0b2d",
+  "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_10022023.csv"
+ },
+ "b6239dde5fd878": {
+  "sha256": "b6239dde5fd878685e6b47a5c2ebac911745acf455e4ecf557b60760fb680b26",
+  "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_12112024.csv"
+ },
+ "b66eca4e26600c": {
+  "sha256": "b66eca4e26600c024b93158b0b71293e48e866c0ba4360467b55e03f1f5b0dca",
+  "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_11022025.csv"
+ },
+ "b91547466d5f21": {
+  "sha256": "b91547466d5f21b98f6f1ddb57808aa8f38bee1d833fe125c34a1dbf0dd9eacc",
+  "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_15052026.csv"
+ },
+ "bb054be8171e26": {
+  "sha256": "bb054be8171e2623a00ce840ca148d318f4b616f4cc1bd0128ee9b121af55339",
+  "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_10092024.csv"
+ },
+ "bb95fd917acac2": {
+  "sha256": "bb95fd917acac2780cd2c442b63e98c0b990786df32f59777e54f6c746e12528",
+  "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_12062026.csv"
+ },
+ "bddcf55472943a": {
+  "sha256": "bddcf55472943a547e29d922a5008ac64834fbb092ebaca8ed6195fda960bbf9",
+  "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_12032026.csv"
+ },
+ "c43c04ac421422": {
+  "sha256": "c43c04ac4214229dd5b608adbc1a61d7a2066540f818442cdf70df4b26b57d3c",
+  "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_09062023.csv"
+ },
+ "c9e0def58a3c92": {
+  "sha256": "c9e0def58a3c92718b32d257708496fe03f16cfc3dd741b2a1958893f7233680",
+  "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_13082024.csv"
+ },
+ "d1afbaee7a1294": {
+  "sha256": "d1afbaee7a1294dc9eb8743371c7a5a950d582c727197c9faff86e67c4a52cf4",
+  "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_14112025.csv"
+ },
+ "d38fb797b3f2b6": {
+  "sha256": "d38fb797b3f2b60f44d02ed8276eec98ef8a0cdc498fed7cfb45d74b1148c6c6",
+  "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_16052025.csv"
+ },
+ "dab3ed0f485ca5": {
+  "sha256": "dab3ed0f485ca5b931fead72018f01b70d5d4be7681f5a1b54dc452e3ea7996b",
+  "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_10022025.csv"
+ },
+ "dd44dc7443444b": {
+  "sha256": "dd44dc7443444b498ecb83803d41c1eb5dc4e3cf63ba082943c543ef0c5ffa38",
+  "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_12022024.csv"
+ },
+ "dfaabbf20b70c7": {
+  "sha256": "dfaabbf20b70c73a675ae08c77e5fcce212c090a35b2c957d677f3b410047fbf",
+  "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_16052024.csv"
+ },
+ "e1074eb15fea52": {
+  "sha256": "e1074eb15fea52f0fc5a64c6e0044aaa6a3a33297a860341224182a3d972cadf",
+  "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_15052023.csv"
+ },
+ "e485686ac7dab8": {
+  "sha256": "e485686ac7dab8c9b147b725c20d364fad98d0a6299b8162e7e48072d36dc0b5",
+  "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_12032026.csv"
+ },
+ "f8b512cfc5eb17": {
+  "sha256": "f8b512cfc5eb1791e7f6e7332a545f1f28f3266c4a5d4d016cb9fa5634e1c92b",
+  "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_12112024.csv"
+ },
+ "fc33c579159097": {
+  "sha256": "fc33c579159097d383dbc78ad760f67f12ba29988c9f30a7f5fe064ee5f60f98",
+  "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_07092023.csv"
+ }
+}

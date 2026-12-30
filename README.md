@@ -1,5 +1,7 @@
 # Competitive Market Intelligence System
 
+**Conditional ranking study** · Open Signals → Holdout or run `python -m signals.challenge`. The [after-cost results](docs/challenge/results.md) separate the original pre-announcement replay from 15 later-entry historical holdout windows.
+
 An integrated market research and financial intelligence dashboard. The Streamlit application combines multi-agent competitor research with this project's filing-based financial RAG, stock data, and company news.
 
 The competitor research workflow is based on [AI-Competitor-Intelligence-Market-Analyst](https://github.com/pinaki-bit/AI-Competitor-Intelligence-Market-Analyst) (MIT licensed; see [LICENSE](LICENSE)). It includes CrewAI orchestration with a LangChain fallback, Gemini model selection and fallback, Tavily web research, SWOT and competitor analysis, market scoring, PDF/Markdown exports, and persistent analysis history.
@@ -33,7 +35,23 @@ streamlit run app.py
 
 Open the **Financial Intelligence** page in Streamlit's page navigation to access filing analysis, statement comparisons, market prices, historical charts, and company news.
 
-The two-position workspace toggle switches pages. **Deep Dive** off uses Quick research; on requests the Pro tier, with explicit fallback when a model is unavailable or its quota is exhausted. The agent activity log is collapsible. SWOT is part of the report. Financial, market and news results persist across reruns within the browser session.
+The workspace toggle switches between Overview, Financial intelligence and Signals. **Deep Dive** off uses Quick research. Turning it on requests the Pro tier, with explicit fallback when a model is unavailable or its quota is exhausted. The agent activity log is collapsible. SWOT is part of the report. Financial, market and news results persist across reruns within the browser session.
+
+## Indian passenger vehicle signals
+
+**Expanded equity study** covers 11 Indian auto manufacturers and 23 pre-announcement windows from April 2021 to October 2026. Open **Signals → Multi-year study** or run `python -m signals.study`. Read the [measured results](docs/auto/results.md), [rule changes and exclusions](docs/auto/methodology.md) and [dated issuer cases](docs/auto/cases.csv). This is a separate manufacturer-level comparison. The original four-issuer study remains reproducible.
+
+**Risk & costs** compares 20 portfolio rules over the same windows, including 15 after warm-up. Open **Signals → Risk & costs** or run `python -m signals.stability`. See the [net results and calendar correction](docs/stability/results.md), [per-window returns](docs/stability/windows.csv) and [order costs](docs/stability/orders.csv). The replay resets ₹1 lakh per window and tests five slippage assumptions. All strategy comparisons are retrospective.
+
+Open **Signals** to compare petrol manuals, inspect issuer forecasts and download the evidence behind a decision. **Financial intelligence → Filings** lists the pilot's quarterly statements. The historical study runs offline without API keys or Ollama.
+
+```sh
+python -m signals.audit
+python -m signals.replay
+python -m signals.forward --publish
+```
+
+The replay writes CSVs, decision snapshots, a Markdown report and a SQLite ledger under `.cmis/replay/`. The final command freezes this month's prospective comparison in a separate local register when comparable inputs exist. See [measured results](docs/signals/results.md), [methodology and forward collection](docs/signals/methodology.md) and [evidence sources](signals/data/sources.json). The historical vehicle test measures Indian dealer dispatches. Bengaluru first-registration validation remains pending.
 
 ## Included recent analyses
 
